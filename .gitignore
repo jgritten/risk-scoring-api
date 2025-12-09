@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite
+*.db
+.env
+.env.*
+.env.local
+!.env.example
+alembic/__pycache__/
+alembic/versions/__pycache__/
+.idea/
+.vscode/
+*.log
+.DS_Store
